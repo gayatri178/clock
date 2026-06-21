@@ -1,0 +1,40 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+    border:4px;
+    box-sizing: border-box;
+}
+
+
+.container{
+    border-radius: 40px;
+    width:50%;
+    height: 50%;
+    margin:40px auto;
+    padding:10px;
+    background-color:grey;
+}
+
+
+.container1{
+    border-radius: 40px;
+    width:80%;
+    height: 80%;
+    margin:40px auto;
+    padding:30px;
+    background-color:black;
+    justify-content: space-evenly;
+    
+}  
+#clock{
+    font-size:60px;
+    font-weight:bold;
+    color: white;
+}  
+#date{
+    font-size:24px;
+    margin-bottom:15px;
+    letter-spacing: 2px;
+    color: white;
+}
